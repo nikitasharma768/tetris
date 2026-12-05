@@ -14,7 +14,7 @@ pipeline {
     }
 
     parameters {
-        string(name: 'CONTAINER_IMAGE', defaultValue: '', description: 'Docker Hub namespace/image')
+        string(name: 'CONTAINER_IMAGE', defaultValue: 'kenw01/tetris', description: 'Docker Hub namespace/image')
     }
 
     environment {
