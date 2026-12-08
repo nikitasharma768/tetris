@@ -26,7 +26,7 @@ class HighScoreManagerTest {
         new HighScoreManager(f).add("Ann", 500);
 
         HighScoreManager reloaded = new HighScoreManager(f);
-        assertEquals(999, reloaded.getHighScore());
+        assertEquals(500, reloaded.getHighScore());
         assertEquals("Ann", reloaded.getScores().get(0).name);
     }
 
